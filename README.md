@@ -5,6 +5,8 @@ facilities: patient registration, appointment scheduling, electronic medical rec
 billing & payments, staff management, and a role-based dashboard.
 
 Built with **PHP 8 + MySQL/MariaDB + Bootstrap 5**, matching the classic XAMPP/LAMP stack.
+<img width="1354" height="617" alt="Screenshot (8)" src="https://github.com/user-attachments/assets/d71da07e-b32b-4f07-95ba-c596740dbf3d" />
+
 
 ## Features
 
@@ -33,11 +35,7 @@ Built with **PHP 8 + MySQL/MariaDB + Bootstrap 5**, matching the classic XAMPP/L
 
 ## Setup (XAMPP / LAMP)
 
-1. Copy the `medtrack/` folder into your web root (e.g. `htdocs/medtrack` for XAMPP).
-2. Create the database and seed data:
-   ```bash
-   mysql -u root -p < database/schema.sql
-   ```
+
    This creates the `medtrack` database, all tables, and three demo accounts
    (password for all: `Passw0rd!`):
    - `admin@medtrack.local` — Administrator
